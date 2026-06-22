@@ -1,0 +1,23 @@
+## Study follow-up test.  ##
+
+    1. hello world
+    2. integers
+    3. iteration
+    4. array and slice
+    5. struct, methods and interfaces
+    6. pointers & errors
+    7. maps
+    8. dependency injection
+    9. mocking
+    10. concurrency
+    11. select
+    12. reflection
+    13. sync
+    14. context
+    15. Intro to property based tests
+    16. math
+    17. reading files
+    18. templates
+    19. generics
+
+
