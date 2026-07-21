@@ -20,4 +20,3 @@
     18. templates
     19. generics
 
-sync
